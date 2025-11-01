@@ -1,0 +1,114 @@
+在城中村，看见那些提前长大的孩子
+
+1
+
+你见过凌晨四点的城中村菜市场吗？
+
+我见过。
+
+不是特意早起，是那个点刚忙完手里的活。肚子饿了，想去巷子口吃点东西，结果撞见了另一幅景象。
+
+一个摊位上，一个男孩正费力地把一筐一筐的蔬菜往下搬。
+
+他的个头不高，看起来也就十三四岁的样子，T恤的背上湿了一大块。他旁边的男人，应该是他父亲，正忙着和另一个摊主搭话，时不时呵斥男孩几句，快一点，再快一点。
+
+男孩不说话，只是埋头干活。
+
+他的手很粗糙，指甲缝里全是黑泥。这双手，本该是握笔的。
+
+我站着看了一会儿。
+
+那个男人终于忙完了，走过来拍了拍男孩的背，递给他一个包子。男孩接过来，狼吞虎咽，几口就没了。
+
+男人说，吃完了赶紧回去睡会儿，七点还要去上学。
+
+男孩点点头，眼睛里全是疲惫。
+
+我忽然就没了胃口。
+
+我们总说，现在的孩子多幸福啊。
+
+可我们忘了，幸福和幸福是不一样的。有些孩子的童年是游乐场和补习班，而有些孩子的童年，是凌晨四点的菜市场和搬不完的货物。
+
+这不是选择，这是他们的日常。
+
+2
+
+我住的这个城中村，租客来了又走。
+
+隔壁前段时间搬来了一对姐弟，还有他们的妈妈。
+
+那个妈妈白天在附近的服装厂上班，晚上还要去做钟点工。每天我快睡觉的时候，才听到她开门回来的声音。
+
+姐姐大概十六七岁，不上学了。
+
+弟弟大概十岁，还在上小学。
+
+这个姐姐，承担了家里大部分的家务。她要买菜，做饭，洗衣，还要接送弟弟。
+
+有一次我出门，刚好碰到她提着一大袋米回来。
+
+袋子很沉，她走几步就要歇一歇，额头上全是汗。我过去想帮她一把，她躲开了，有点警惕地看着我。
+
+我说，我住你隔壁，帮你提到楼上。
+
+她犹豫了一下，还是把米递给了我。
+
+到了门口，弟弟正在屋里大声放着动画片。她打开门，一股剩饭的味道飘了出来。
+
+她说了声谢谢，声音很小，然后就关上了门。
+
+后来我听房东说，这家人的爸爸在老家，好像是身体不好，干不了重活。全家都指望那个妈妈。
+
+房东叹气说，那个姐姐本来成绩很好，非要退学出来，说要打工。她妈妈不同意，她就自己跑到了城中村，找到了妈妈，哪里也不去了。
+
+她妈妈没办法，只好让她先在家里管着弟弟。
+
+我常常在阳台上，看到那个姐姐在狭窄的过道里洗衣服。
+
+她的身形很瘦小，蹲在那里，搓板的声音哗啦啦响。有时候弟弟放学回来，会跑过去和她闹，她也不骂，只是把弟弟推开，让他自己去玩。
+
+她不怎么笑，脸上总有一种不属于她这个年纪的平静。
+
+这种平静，比哭闹更让人心里发酸。
+
+她才十六岁。
+
+她已经开始用肩膀，去扛一个家了。
+
+3Solve this linear system using substitution:
+
+$-2x + y = 6$
+$4x - 2y = 5$
+
+Please provide the solution as an ordered pair $(x, y)$ or state if there is no solution or infinitely many solutions.Here is the step-by-step solution using the substitution method:
+
+**System of Equations:**
+1) $-2x + y = 6$
+2) $4x - 2y = 5$
+
+**Step 1: Solve one equation for one variable.**
+The first equation is the easiest to solve for $y$:
+$-2x + y = 6$
+Add $2x$ to both sides:
+$y = 2x + 6$
+
+**Step 2: Substitute this expression into the other equation.**
+Substitute $(2x + 6)$ for $y$ in the second equation:
+$4x - 2(2x + 6) = 5$
+
+**Step 3: Solve the resulting equation for $x$.**
+Distribute the $-2$:
+$4x - 4x - 12 = 5$
+Combine the $x$ terms:
+$0x - 12 = 5$
+$0 - 12 = 5$
+$-12 = 5$
+
+**Step 4: Analyze the result.**
+The variables $x$ and $y$ have both been eliminated, resulting in a false statement ($-12$ does not equal $5$). This indicates that there is a contradiction.
+
+When solving a system of equations, a false statement like this means that there is no pair of $(x, y)$ values that can satisfy both equations simultaneously. The lines represented by these equations are parallel and never intersect.
+
+**Conclusion:**
+There is **no solution** to this system.
